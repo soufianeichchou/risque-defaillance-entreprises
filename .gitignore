@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environnement et secrets
+.env
+*.pem
+
+# Airflow (volumes locaux)
+logs/
+plugins/
+config/airflow.cfg
+airflow.db
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/.terraform.lock.hcl
+terraform/*.tfvars
+!terraform/*.tfvars.example
+crash.log
+
+# Données locales
+data/
+*.parquet
+*.csv
+*.zip
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
