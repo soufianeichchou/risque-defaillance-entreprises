@@ -1,0 +1,4 @@
+# Copier en terraform.tfvars (ignoré par git)
+environment    = "dev"
+aws_region     = "eu-west-3"
+use_localstack = true
